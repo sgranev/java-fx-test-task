@@ -1,6 +1,9 @@
 # Human Creator: Getting Started
 This guide will walk you through running a Human Creator application. Make sure you have Java 8 with integrated JavaFX installed on your machine. You can use a distribution like Corretto 1.8.
 
+# Learning Materials
+Beginner Blender lessons are available in [lessons/blender](lessons/blender/README.md).
+
 # Prerequisites
 1. **Java 8 with integrated JavaFX:** Ensure that you have Java 8 (e.g., Corretto 1.8.0_382) installed on your machine.
 
